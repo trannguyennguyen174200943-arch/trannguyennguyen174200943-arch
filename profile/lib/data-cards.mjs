@@ -12,6 +12,11 @@ function integer(value) {
   return Number.isFinite(result) ? Math.max(0, Math.round(result)) : 0;
 }
 
+function dayCount(value) {
+  const count = integer(value);
+  return `${count} ${count === 1 ? 'day' : 'days'}`;
+}
+
 function shortDate(value, withYear = false) {
   if (!value) return '—';
   const date = new Date(`${String(value).slice(0, 10)}T12:00:00Z`);
@@ -237,8 +242,8 @@ export function buildDataCards(config, data, theme, helpers) {
     const visible = [
       'THE LONG GAME', 'One day. One square.', period, 'MON', 'WED', 'FRI',
       'Less', 'More', 'Longest streak', 'TOTAL CONTRIBUTIONS', total,
-      'CURRENT STREAK', `${integer(current.length)} days`, dateRange(current.start, current.end),
-      'LONGEST STREAK', `${integer(longest.length)} days`, dateRange(longest.start, longest.end),
+      'CURRENT STREAK', dayCount(current.length), dateRange(current.start, current.end),
+      'LONGEST STREAK', dayCount(longest.length), dateRange(longest.start, longest.end),
       ...(data.sample ? ['Sample data'] : []),
     ];
     let body = heading('THE LONG GAME', 'One day. One square.', 1280, data.sample);
@@ -296,17 +301,17 @@ export function buildDataCards(config, data, theme, helpers) {
     body += text(984, 122, 'TOTAL CONTRIBUTIONS', { size: 12, fill: theme.secondary, extra: 'letter-spacing="1"' });
     body += text(984, 164, total, { size: total.length > 7 ? 31 : 39, weight: 600 });
     body += text(984, 202, 'CURRENT STREAK', { size: 12, fill: theme.secondary, extra: 'letter-spacing="1"' });
-    body += text(984, 233, `${integer(current.length)} days`, { size: 25, weight: 600 });
+    body += text(984, 233, dayCount(current.length), { size: 25, weight: 600 });
     body += text(984, 253, dateRange(current.start, current.end), { size: 11, fill: theme.secondary });
     body += text(984, 283, 'LONGEST STREAK', { size: 12, fill: theme.secondary, extra: 'letter-spacing="1"' });
-    body += text(984, 314, `${integer(longest.length)} days`, { size: 25, weight: 600 });
+    body += text(984, 314, dayCount(longest.length), { size: 25, weight: 600 });
     body += text(984, 334, dateRange(longest.start, longest.end), { size: 11, fill: theme.secondary });
     add({
       id: 'streak',
       width: 1280,
       height: 365,
       title: 'Contribution calendar and streaks',
-      description: `${data.sample ? 'Sample data. ' : ''}${period}. ${total} contributions. Current streak: ${integer(current.length)} days, ${dateRange(current.start, current.end)}. Longest streak: ${integer(longest.length)} days, ${dateRange(longest.start, longest.end)}. The outlined squares mark the longest streak.`,
+      description: `${data.sample ? 'Sample data. ' : ''}${period}. ${total} contributions. Current streak: ${dayCount(current.length)}, ${dateRange(current.start, current.end)}. Longest streak: ${dayCount(longest.length)}, ${dateRange(longest.start, longest.end)}. The outlined squares mark the longest streak.`,
       body,
     }, visible);
   }
@@ -369,19 +374,24 @@ export function buildDataCards(config, data, theme, helpers) {
   for (let index = 0; index < 4; index++) {
     const link = links[index] ?? { name: ['Instagram', 'GitHub', 'LinkedIn', 'Email'][index] };
     const name = clipped(link.name ?? link.label ?? `Link ${index + 1}`, 16);
+    const unconfigured = link.url === null;
     let body = `<g class="flip" style="--delay:${(index * 0.15).toFixed(2)}s"><rect x="24" y="23" width="54" height="54" rx="8" fill="${theme.squares[0]}"/>`;
     body += icon(link.icon ?? link.name ?? 'link', 38, 37, 26, theme.text);
     body += '</g>';
-    body += text(95, 57, name, { size: name.length > 11 ? 17 : 20, weight: 500 });
-    body += `<path d="M267 40H276V49M276 40L265 51" fill="none" stroke="${theme.secondary}" stroke-width="1.6" stroke-linecap="square"/>`;
+    body += text(95, unconfigured ? 48 : 57, name, { size: name.length > 11 ? 17 : 20, weight: 500 });
+    if (unconfigured) {
+      body += text(95, 71, 'Not linked yet', { size: 12, fill: theme.secondary });
+    } else {
+      body += `<path d="M267 40H276V49M276 40L265 51" fill="none" stroke="${theme.secondary}" stroke-width="1.6" stroke-linecap="square"/>`;
+    }
     add({
       id: `link-${index + 1}`,
       width: 300,
       height: 100,
       title: name,
-      description: `${name} contact link.`,
+      description: unconfigured ? `${name} contact is not configured. Not linked yet.` : `${name} contact link.`,
       body,
-    }, [name]);
+    }, [name, ...(unconfigured ? ['Not linked yet'] : [])]);
   }
 
   return cards;

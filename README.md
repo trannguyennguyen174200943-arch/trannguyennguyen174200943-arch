@@ -3,36 +3,36 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg">
-  <img alt="A square portrait and pixel lettering for YOURNAME, @USERNAME, in CITY, COUNTRY. Generic avatar placeholder; configure your photo." src="./profile/cards/header-light.svg" width="100%">
+  <img alt="A square avatar and pixel lettering for NGUYEN, @trannguyennguyen174200943-arch, in Đà Nẵng, Việt Nam." src="./profile/cards/header-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg">
-  <img alt="2026-12-21: feat: building my next creative corner of the web. 2026-12-14: learn: exploring motion, shaders, and the small details. 2026-11-21: ship: a new idea, from first commit to production. 2024-01-01: init: started turning curiosity into code" src="./profile/cards/about-light.svg" width="100%">
+  <img alt="2026-11-26: build: add AIoT biosignal research prototype. 2026-06-06: feat: add ESP32 wearable firmware. 2026-05-26: build: add rehabilitation digital twin. 2026-05-15: init: publish TumorSight prototype" src="./profile/cards/about-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg">
-  <img alt="JavaScript, TypeScript, Node.js, React, Next.js, HTML, CSS, Tailwind, Three.js, GSAP, Python, PostgreSQL, Git, Docker, Figma, VS Code" src="./profile/cards/stack-light.svg" width="100%">
+  <img alt="Python, C++, JavaScript, Arduino, ESP32, FreeRTOS, LVGL, FastAPI, PyTorch, TensorFlow, Keras, NumPy, OpenCV, SQLite, Three.js, Webots" src="./profile/cards/stack-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg">
-  <img alt="Sample data. 1,108 commits, 97 prs, 52 issues, 128 stars, 24 repos. Block heights use a logarithmic scale." src="./profile/cards/stats-light.svg" width="49%">
+  <img alt="12 commits, 0 prs, 0 issues, 1 stars, 10 repos. Block heights use a logarithmic scale." src="./profile/cards/stats-light.svg" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg">
-  <img alt="Sample data. A grid of 100 squares shows public repository language sizes. TypeScript: 46%, JavaScript: 25%, CSS: 14%, Python: 9%, HTML: 6%." src="./profile/cards/languages-light.svg" width="49%">
+  <img alt="A grid of 100 squares shows public repository language sizes. HTML: 32%, Python: 24%, JavaScript: 16%, Jupyter Notebook: 12%, C++: 11%, Other: 5%." src="./profile/cards/languages-light.svg" width="49%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-  <img alt="Sample data. Dec 21, 2025 — Dec 20, 2026. 1,498 contributions. Current streak: 9 days, Dec 12 — Dec 20, 2026. Longest streak: 34 days, Jul 27 — Aug 29, 2026. The outlined squares mark the longest streak." src="./profile/cards/streak-light.svg" width="100%">
+  <img alt="Dec 21, 2025 — Dec 20, 2026. 18 contributions. Current streak: 0 days, No active run. Longest streak: 1 day, Nov 29 — Nov 29, 2026. The outlined squares mark the longest streak." src="./profile/cards/streak-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -41,58 +41,56 @@
   <img alt="Four selected repositories. Each project card links to its repository." src="./profile/cards/projects-heading-light.svg" width="100%">
 </picture>
 
-<a href="https://github.com/USERNAME/project-one">
+<a href="https://github.com/trannguyennguyen174200943-arch/AIOT">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg">
-  <img alt="Replace this with one sentence about your first project.. TypeScript. Tags: web, creative, featured." src="./profile/cards/project-1-light.svg" width="49%">
+  <img alt="Research prototype combining wearable sensors, radar and AI for biosignal monitoring.. Jupyter Notebook. Tags: AIoT, Biosignals, TinyML." src="./profile/cards/project-1-light.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/USERNAME/project-two">
+<a href="https://github.com/trannguyennguyen174200943-arch/wearable">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg">
-  <img alt="Replace this with one sentence about your second project.. JavaScript. Tags: motion, interactive." src="./profile/cards/project-2-light.svg" width="49%">
+  <img alt="ESP32 firmware for biosignal streaming, motion filtering and an LVGL smartwatch interface.. C++. Tags: ESP32, Wearables, LVGL." src="./profile/cards/project-2-light.svg" width="49%">
 </picture>
 </a>
 
-<a href="https://github.com/USERNAME/project-three">
+<a href="https://github.com/trannguyennguyen174200943-arch/Digital-twin">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg">
-  <img alt="Replace this with one sentence about your third project.. Python. Tags: tools, automation." src="./profile/cards/project-3-light.svg" width="49%">
+  <img alt="Rehabilitation digital twin connecting ESP32 sensors, a FastAPI backend and Webots simulation.. Python. Tags: Digital twin, Webots, Rehabilitation." src="./profile/cards/project-3-light.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/USERNAME/project-four">
+<a href="https://github.com/trannguyennguyen174200943-arch/Tumor-sight">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg">
-  <img alt="Replace this with one sentence about your fourth project.. CSS. Tags: design, open-source." src="./profile/cards/project-4-light.svg" width="49%">
+  <img alt="Brain MRI analysis prototype with segmentation modules and an interactive 3D viewer.. Python. Tags: Medical imaging, Segmentation, Three.js." src="./profile/cards/project-4-light.svg" width="49%">
 </picture>
 </a>
 
-<a href="https://www.instagram.com/USERNAME/">
+<!-- link-1: not configured -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg">
-  <img alt="Instagram contact link." src="./profile/cards/link-1-light.svg" width="23%">
+  <img alt="Instagram contact is not configured. Not linked yet." src="./profile/cards/link-1-light.svg" width="23%">
 </picture>
-</a>
-<a href="https://github.com/USERNAME">
+<a href="https://github.com/trannguyennguyen174200943-arch">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-2-light.svg">
   <img alt="GitHub contact link." src="./profile/cards/link-2-light.svg" width="23%">
 </picture>
 </a>
-<a href="https://www.linkedin.com/in/USERNAME/">
+<!-- link-3: not configured -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg">
-  <img alt="LinkedIn contact link." src="./profile/cards/link-3-light.svg" width="23%">
+  <img alt="LinkedIn contact is not configured. Not linked yet." src="./profile/cards/link-3-light.svg" width="23%">
 </picture>
-</a>
-<a href="mailto:you@example.com">
+<a href="mailto:trannguyennguyen174200943@gmail.com">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-4-light.svg">

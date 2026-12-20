@@ -1,6 +1,6 @@
 # Your profile, in squares
 
-This project creates 16 animated SVG cards in both light and dark themes, plus the `README.md` that arranges them for a GitHub profile. All personal details live in `profile/config.json`. The initial configuration contains clearly marked demo content because no actual name, username, photo, projects, or links were supplied.
+This project creates 16 animated SVG cards in both light and dark themes, plus the `README.md` that arranges them for a GitHub profile. All personal details live in `profile/config.json`. It is configured for `trannguyennguyen174200943-arch`, with four public projects, fetched GitHub statistics, and the account's current GitHub identicon as the portrait. Instagram and LinkedIn remain unconfigured.
 
 ## Run locally
 
@@ -29,7 +29,7 @@ Edit `profile/config.json`:
 - Replace the four about entries with your own messages and dates, newest first.
 - List up to 16 tools. Supported Simple Icons names get their logos; other tools get a small line icon.
 - Replace the four featured projects with real names, URLs, descriptions, languages, and two or three tags.
-- Set your Instagram, GitHub, LinkedIn, and email destinations.
+- Set your Instagram, GitHub, LinkedIn, and email destinations. Use `"url": null` for a contact you have not configured: its card stays visible with “Not linked yet” and has no clickable link. Project URLs are always required.
 - Point `photo.path` at your own local portrait. Set `photo.crop.left`, `top`, `width`, and `height` as fractions of the original image (each between 0 and 1), with a crop that encloses your face. Set `photo.background` to the plain background color and adjust `photo.backgroundTolerance` to leave matching background squares empty. The renderer uses Sharp to turn the crop into a grid of squares. The default fallback is a clearly illustrative pixel portrait.
 
 The configuration also contains rendering and color options. Follow the existing field names and types rather than changing the renderer. Avoid putting tokens or other secrets in the configuration.
@@ -42,7 +42,7 @@ Commits, pull requests, and issues cover the displayed 365 UTC dates. Stars, rep
 
 ## Use it on GitHub
 
-Create the public profile repository `USERNAME/USERNAME`, replacing both occurrences with your actual GitHub username. Put these files in that repository, replace the demo configuration, and commit the generated `profile/cards/` assets and `README.md`, along with the source, `package.json`, and `package-lock.json`. Push the repository yourself.
+Create the public profile repository `trannguyennguyen174200943-arch/trannguyennguyen174200943-arch`. Put these files in that repository, review your configuration, and commit the generated `profile/cards/` assets and `README.md`, along with the source, `package.json`, and `package-lock.json`. Push the repository yourself.
 
 The included workflow runs daily, can be started by hand from Actions, and runs after relevant `profile/` source changes. It installs the exact locked dependencies, fetches with GitHub’s built-in `GITHUB_TOKEN`, renders, validates, and commits changed generated files only. The workflow requests `contents: write`; your repository or organization must permit workflow write access. No personal token secret is required. GitHub may delay scheduled runs, and the first scheduled run uses the workflow from the default branch.
 

@@ -20,7 +20,7 @@ function checkConfig(value) {
     if (!Array.isArray(project.tags) || project.tags.length < 2 || project.tags.length > 3)
       throw new Error(`Project "${project.name}" must have two or three tags.`);
   }
-  for (const entry of [...value.projects, ...value.links]) {
+  for (const entry of [...value.projects, ...value.links.filter(link => link.url !== null)]) {
     if (!/^(https:\/\/|mailto:)/.test(entry.url)) throw new Error(`Use an https: or mailto: URL for ${entry.name}.`);
   }
   const duration = value.animation?.duration ?? 12;
@@ -79,7 +79,8 @@ function picture(id, width, href) {
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/${id}-light.svg">
   <img alt="${esc(card.description)}" src="./profile/cards/${id}-light.svg" width="${width}">
 </picture>`;
-  return href ? `<a href="${esc(href)}">\n${element}\n</a>` : element;
+  if (href) return `<a href="${esc(href)}">\n${element}\n</a>`;
+  return href === null && id.startsWith('link-') ? `<!-- ${id}: not configured -->\n${element}` : element;
 }
 
 const blocks = [

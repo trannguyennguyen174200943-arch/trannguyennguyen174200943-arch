@@ -85,8 +85,10 @@ export function validateSvg(source, filename = 'card.svg') {
   return failures;
 }
 
-export function validateReadme(source) {
+export function validateReadme(source, { unlinkedIds = [] } = {}) {
   const failures = [];
+  // Only explicitly unconfigured contact cards may omit their surrounding link.
+  const unlinked = new Set(unlinkedIds.filter(id => /^link-[1-4]$/.test(id)));
   const pictures = Array.from(source.matchAll(/<picture\b[^>]*>([\s\S]*?)<\/picture>/gi));
   if (pictures.length !== CARD_IDS.length) failures.push(`README.md: expected ${CARD_IDS.length} picture elements, found ${pictures.length}.`);
   for (const id of CARD_IDS) {
@@ -108,10 +110,18 @@ export function validateReadme(source) {
     if (id.startsWith('project-') || id.startsWith('link-')) {
       const before = source.slice(0, picture.index);
       const after = source.slice(picture.index + picture[0].length);
-      const openAnchor = before.lastIndexOf('<a ');
-      const closeAnchor = before.lastIndexOf('</a>');
-      if (openAnchor < 0 || openAnchor < closeAnchor ||
-          !/\bhref\s*=\s*["'][^"']+["']/i.test(before.slice(openAnchor)) || !/^\s*<\/a>/i.test(after)) {
+      const lastAnchor = Array.from(before.matchAll(/<\/?a\b[^>]*>/gi)).at(-1)?.[0] ?? '';
+      const inAnchor = /^<a\b/i.test(lastAnchor);
+      if (unlinked.has(id)) {
+        if (inAnchor || /^\s*<\/a>/i.test(after)) {
+          failures.push(`README.md: ${id} is not configured and must not have a surrounding link.`);
+        }
+        if (!before.trimEnd().endsWith(`<!-- ${id}: not configured -->`)) {
+          failures.push(`README.md: ${id} needs a not-configured comment directly before its picture.`);
+        }
+        continue;
+      }
+      if (!inAnchor || !/\bhref\s*=\s*["'][^"']+["']/i.test(lastAnchor) || !/^\s*<\/a>/i.test(after)) {
         failures.push(`README.md: ${id} needs its own surrounding link.`);
       }
     }
@@ -142,8 +152,15 @@ export async function validateProject(projectRoot = PROJECT_ROOT) {
     }
   }));
   failures.push(...results.flat());
+  let unlinkedIds = [];
   try {
-    failures.push(...validateReadme(await readFile(path.join(projectRoot, 'README.md'), 'utf8')));
+    const config = JSON.parse(await readFile(path.join(projectRoot, 'profile', 'config.json'), 'utf8'));
+    unlinkedIds = (config.links ?? []).flatMap((link, index) => link.url === null ? [`link-${index + 1}`] : []);
+  } catch (error) {
+    failures.push(`profile/config.json: ${error.message}`);
+  }
+  try {
+    failures.push(...validateReadme(await readFile(path.join(projectRoot, 'README.md'), 'utf8'), { unlinkedIds }));
   } catch (error) {
     failures.push(`README.md: ${error.message}`);
   }

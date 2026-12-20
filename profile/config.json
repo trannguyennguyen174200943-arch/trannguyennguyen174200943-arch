@@ -1,73 +1,74 @@
 {
-  "username": "USERNAME",
-  "name": "YOURNAME",
-  "role": "Full stack developer building cinematic portfolio sites",
-  "location": "CITY, COUNTRY",
+  "username": "trannguyennguyen174200943-arch",
+  "name": "NGUYEN",
+  "role": "Building AIoT, wearables & health-tech prototypes",
+  "location": "Đà Nẵng, Việt Nam",
   "photo": {
-    "path": "profile/assets/avatar-placeholder.png",
+    "path": "profile/assets/github-avatar.png",
+    "label": "GITHUB AVATAR / 40 × 40",
     "crop": { "left": 0, "top": 0, "width": 1, "height": 1 },
-    "background": "#ffffff",
+    "background": "#f0f0f0",
     "backgroundTolerance": 28
   },
   "about": [
-    { "message": "feat: building my next creative corner of the web", "date": "2026-12-21", "label": "today" },
-    { "message": "learn: exploring motion, shaders, and the small details", "date": "2026-12-14", "label": "this week" },
-    { "message": "ship: a new idea, from first commit to production", "date": "2026-11-21", "label": "last month" },
-    { "message": "init: started turning curiosity into code", "date": "2024-01-01", "label": "2024" }
+    { "message": "build: add AIoT biosignal research prototype", "date": "2026-11-26" },
+    { "message": "feat: add ESP32 wearable firmware", "date": "2026-06-06" },
+    { "message": "build: add rehabilitation digital twin", "date": "2026-05-26" },
+    { "message": "init: publish TumorSight prototype", "date": "2026-05-15" }
   ],
   "stack": [
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "TypeScript", "icon": "typescript" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "React", "icon": "react" },
-    { "name": "Next.js", "icon": "nextdotjs" },
-    { "name": "HTML", "icon": "html5" },
-    { "name": "CSS", "icon": "css" },
-    { "name": "Tailwind", "icon": "tailwindcss" },
-    { "name": "Three.js", "icon": "threedotjs" },
-    { "name": "GSAP", "icon": "gsap" },
     { "name": "Python", "icon": "python" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "Git", "icon": "git" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Figma", "icon": "figma" },
-    { "name": "VS Code", "icon": "visualstudiocode" }
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Arduino", "icon": "arduino" },
+    { "name": "ESP32", "icon": "espressif" },
+    { "name": "FreeRTOS", "icon": "freertos" },
+    { "name": "LVGL", "icon": "lvgl" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "Keras", "icon": "keras" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Webots", "icon": "webots" }
   ],
   "projects": [
     {
-      "name": "project-one",
-      "url": "https://github.com/USERNAME/project-one",
-      "description": "Replace this with one sentence about your first project.",
-      "language": "TypeScript",
-      "tags": ["web", "creative", "featured"]
+      "name": "AIOT",
+      "url": "https://github.com/trannguyennguyen174200943-arch/AIOT",
+      "description": "Research prototype combining wearable sensors, radar and AI for biosignal monitoring.",
+      "language": "Jupyter Notebook",
+      "tags": ["AIoT", "Biosignals", "TinyML"]
     },
     {
-      "name": "project-two",
-      "url": "https://github.com/USERNAME/project-two",
-      "description": "Replace this with one sentence about your second project.",
-      "language": "JavaScript",
-      "tags": ["motion", "interactive"]
+      "name": "wearable",
+      "url": "https://github.com/trannguyennguyen174200943-arch/wearable",
+      "description": "ESP32 firmware for biosignal streaming, motion filtering and an LVGL smartwatch interface.",
+      "language": "C++",
+      "tags": ["ESP32", "Wearables", "LVGL"]
     },
     {
-      "name": "project-three",
-      "url": "https://github.com/USERNAME/project-three",
-      "description": "Replace this with one sentence about your third project.",
+      "name": "Digital-twin",
+      "url": "https://github.com/trannguyennguyen174200943-arch/Digital-twin",
+      "description": "Rehabilitation digital twin connecting ESP32 sensors, a FastAPI backend and Webots simulation.",
       "language": "Python",
-      "tags": ["tools", "automation"]
+      "tags": ["Digital twin", "Webots", "Rehabilitation"]
     },
     {
-      "name": "project-four",
-      "url": "https://github.com/USERNAME/project-four",
-      "description": "Replace this with one sentence about your fourth project.",
-      "language": "CSS",
-      "tags": ["design", "open-source"]
+      "name": "Tumor-sight",
+      "url": "https://github.com/trannguyennguyen174200943-arch/Tumor-sight",
+      "description": "Brain MRI analysis prototype with segmentation modules and an interactive 3D viewer.",
+      "language": "Python",
+      "tags": ["Medical imaging", "Segmentation", "Three.js"]
     }
   ],
   "links": [
-    { "name": "Instagram", "url": "https://www.instagram.com/USERNAME/", "icon": "instagram" },
-    { "name": "GitHub", "url": "https://github.com/USERNAME", "icon": "github" },
-    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/USERNAME/", "icon": "linkedin" },
-    { "name": "Email", "url": "mailto:you@example.com", "icon": "mail" }
+    { "name": "Instagram", "url": null, "icon": "instagram" },
+    { "name": "GitHub", "url": "https://github.com/trannguyennguyen174200943-arch", "icon": "github" },
+    { "name": "LinkedIn", "url": null, "icon": "linkedin" },
+    { "name": "Email", "url": "mailto:trannguyennguyen174200943@gmail.com", "icon": "mail" }
   ],
   "animation": { "duration": 12 },
   "theme": {

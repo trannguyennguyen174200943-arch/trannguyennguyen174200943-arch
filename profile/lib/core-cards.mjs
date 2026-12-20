@@ -90,7 +90,7 @@ export function buildCoreCards(config, theme, h, portrait) {
       level === null ? theme.squares[0] : portraitShades[level],
       (row * .018 + col * .012));
   }
-  header += text(41, 378, portrait.placeholder ? 'PHOTO / ADD YOUR OWN' : 'PORTRAIT / 40 × 40', { size: 12, fill: theme.secondary });
+  header += text(41, 378, config.photo?.label || (portrait.placeholder ? 'PHOTO / ADD YOUR OWN' : 'PORTRAIT / 40 × 40'), { size: 12, fill: theme.secondary });
   header += square(400, 45, 9, theme.squares[3]) + text(420, 54, `@${config.username}`, { size: 16, fill: theme.secondary });
   header += text(1200, 54, 'BUILD. SHIP. REPEAT.', { size: 13, fill: theme.secondary, anchor: 'end' });
   const nameCells = [];
@@ -111,7 +111,7 @@ export function buildCoreCards(config, theme, h, portrait) {
   const cards = [{
     id: 'header', width: 1280, height: 420,
     title: `${config.name} — ${config.role}`,
-    description: `A square portrait and pixel lettering for ${config.name}, @${config.username}, in ${config.location}.${portrait.placeholder ? ' Generic avatar placeholder; configure your photo.' : ''}`,
+    description: `A square avatar and pixel lettering for ${config.name}, @${config.username}, in ${config.location}.${portrait.placeholder ? ' Generic avatar placeholder; configure your photo.' : ''}`,
     body: header,
     text: [config.username, config.name, config.role, config.location, '@', 'PHOTO / ADD YOUR OWN', 'PORTRAIT / 40 × 40', 'BUILD. SHIP. REPEAT.', 'A LITTLE MORE EVERY DAY'].join(' '),
   }];
