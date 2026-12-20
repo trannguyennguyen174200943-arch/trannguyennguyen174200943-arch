@@ -1,0 +1,89 @@
+{
+  "username": "USERNAME",
+  "name": "YOURNAME",
+  "role": "Full stack developer building cinematic portfolio sites",
+  "location": "CITY, COUNTRY",
+  "photo": {
+    "path": "profile/assets/avatar-placeholder.png",
+    "crop": { "left": 0, "top": 0, "width": 1, "height": 1 },
+    "background": "#ffffff",
+    "backgroundTolerance": 28
+  },
+  "about": [
+    { "message": "feat: building my next creative corner of the web", "date": "2026-12-21", "label": "today" },
+    { "message": "learn: exploring motion, shaders, and the small details", "date": "2026-12-14", "label": "this week" },
+    { "message": "ship: a new idea, from first commit to production", "date": "2026-11-21", "label": "last month" },
+    { "message": "init: started turning curiosity into code", "date": "2024-01-01", "label": "2024" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "GSAP", "icon": "gsap" },
+    { "name": "Python", "icon": "python" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "VS Code", "icon": "visualstudiocode" }
+  ],
+  "projects": [
+    {
+      "name": "project-one",
+      "url": "https://github.com/USERNAME/project-one",
+      "description": "Replace this with one sentence about your first project.",
+      "language": "TypeScript",
+      "tags": ["web", "creative", "featured"]
+    },
+    {
+      "name": "project-two",
+      "url": "https://github.com/USERNAME/project-two",
+      "description": "Replace this with one sentence about your second project.",
+      "language": "JavaScript",
+      "tags": ["motion", "interactive"]
+    },
+    {
+      "name": "project-three",
+      "url": "https://github.com/USERNAME/project-three",
+      "description": "Replace this with one sentence about your third project.",
+      "language": "Python",
+      "tags": ["tools", "automation"]
+    },
+    {
+      "name": "project-four",
+      "url": "https://github.com/USERNAME/project-four",
+      "description": "Replace this with one sentence about your fourth project.",
+      "language": "CSS",
+      "tags": ["design", "open-source"]
+    }
+  ],
+  "links": [
+    { "name": "Instagram", "url": "https://www.instagram.com/USERNAME/", "icon": "instagram" },
+    { "name": "GitHub", "url": "https://github.com/USERNAME", "icon": "github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/USERNAME/", "icon": "linkedin" },
+    { "name": "Email", "url": "mailto:you@example.com", "icon": "mail" }
+  ],
+  "animation": { "duration": 12 },
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

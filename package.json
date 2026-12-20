@@ -1,0 +1,26 @@
+{
+  "name": "square-profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A GitHub profile built from self-contained, animated square SVG cards.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "test": "node --test",
+    "build": "npm run fetch && npm run render && npm run validate",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "0.9.12"
+  }
+}
