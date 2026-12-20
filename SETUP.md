@@ -1,6 +1,6 @@
 # Your profile, in squares
 
-This project creates 16 animated SVG cards in both light and dark themes, plus the `README.md` that arranges them for a GitHub profile. All personal details live in `profile/config.json`. It is configured for `trannguyennguyen174200943-arch`, with four public projects, fetched GitHub statistics, and the account's current GitHub identicon as the portrait. Instagram and LinkedIn remain unconfigured.
+This project creates 16 animated SVG cards in both light and dark themes, plus the `README.md` that arranges them for a GitHub profile. All personal details live in `profile/config.json`. It is configured for `trannguyennguyen174200943-arch`, with four public projects, fetched GitHub statistics, and a face crop from the supplied portrait photo. The original image is kept in `profile/assets/portrait.png`; its crop is configured in `profile/config.json`. Instagram and LinkedIn remain unconfigured.
 
 ## Run locally
 

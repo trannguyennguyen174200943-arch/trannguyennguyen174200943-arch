@@ -4,11 +4,11 @@
   "role": "Building AIoT, wearables & health-tech prototypes",
   "location": "Đà Nẵng, Việt Nam",
   "photo": {
-    "path": "profile/assets/github-avatar.png",
-    "label": "GITHUB AVATAR / 40 × 40",
-    "crop": { "left": 0, "top": 0, "width": 1, "height": 1 },
-    "background": "#f0f0f0",
-    "backgroundTolerance": 28
+    "path": "profile/assets/portrait.png",
+    "label": "PORTRAIT / 40 × 40",
+    "crop": { "left": 0.42592593, "top": 0.24537038, "width": 0.25925926, "height": 0.25925926 },
+    "background": "#ffffff",
+    "backgroundTolerance": 0
   },
   "about": [
     { "message": "build: add AIoT biosignal research prototype", "date": "2026-11-26" },
