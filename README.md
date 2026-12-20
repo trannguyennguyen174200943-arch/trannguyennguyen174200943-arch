@@ -21,18 +21,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg">
-  <img alt="12 commits, 0 prs, 0 issues, 1 stars, 10 repos. Block heights use a logarithmic scale." src="./profile/cards/stats-light.svg" width="49%">
+  <img alt="12 commits, 0 prs, 0 issues, 1 stars, 11 repos. Block heights use a logarithmic scale." src="./profile/cards/stats-light.svg" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg">
-  <img alt="A grid of 100 squares shows public repository language sizes. HTML: 32%, Python: 24%, JavaScript: 16%, Jupyter Notebook: 12%, C++: 11%, Other: 5%." src="./profile/cards/languages-light.svg" width="49%">
+  <img alt="A grid of 100 squares shows public repository language sizes. HTML: 31%, Python: 23%, JavaScript: 19%, Jupyter Notebook: 11%, C++: 11%, Other: 5%." src="./profile/cards/languages-light.svg" width="49%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-  <img alt="Dec 21, 2025 — Dec 20, 2026. 18 contributions. Current streak: 0 days, No active run. Longest streak: 1 day, Nov 29 — Nov 29, 2026. The outlined squares mark the longest streak." src="./profile/cards/streak-light.svg" width="100%">
+  <img alt="Dec 21, 2025 — Dec 20, 2026. 19 contributions. Current streak: 1 day, Dec 20 — Dec 20, 2026. Longest streak: 1 day, Dec 20 — Dec 20, 2026. The outlined squares mark the longest streak." src="./profile/cards/streak-light.svg" width="100%">
 </picture>
 
 <picture>
