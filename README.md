@@ -32,7 +32,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-  <img alt="Dec 26, 2025 — Dec 25, 2026. 19 contributions. Current streak: 0 days, No active run. Longest streak: 1 day, Dec 20 — Dec 20, 2026. The outlined squares mark the longest streak." src="./profile/cards/streak-light.svg" width="100%">
+  <img alt="Dec 27, 2025 — Dec 26, 2026. 19 contributions. Current streak: 0 days, No active run. Longest streak: 1 day, Dec 20 — Dec 20, 2026. The outlined squares mark the longest streak." src="./profile/cards/streak-light.svg" width="100%">
 </picture>
 
 <picture>
